@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doubao Media Helper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel">
+      <header class="hero">
+        <p class="eyebrow">Chrome Extension</p>
+        <h1>Doubao Media Helper</h1>
+        <p class="subtitle">Inspect and download media detected on Doubao pages.</p>
+      </header>
+
+      <section class="stats">
+        <article class="stat-card">
+          <span class="stat-label">Images</span>
+          <strong class="stat-value" id="imageCount">0</strong>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">Videos</span>
+          <strong class="stat-value" id="videoCount">0</strong>
+        </article>
+      </section>
+
+      <section class="meta">
+        <div class="meta-row">
+          <span>Status</span>
+          <span id="statusText">Loading...</span>
+        </div>
+        <div class="meta-row">
+          <span>Version</span>
+          <span id="versionText">public</span>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button id="openDoubao" type="button">Open Doubao</button>
+        <button id="refreshState" class="secondary" type="button">Refresh</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
