@@ -23,6 +23,12 @@ This repository contains a cleaned-up public packaging of a Chrome extension for
 3. Click `Load unpacked`.
 4. Select this folder.
 
+## Support
+
+If this project helps you, you can support the author here:
+
+![Chocklin reward QR code](./reward-qrcode.png)
+
 ## Notes
 
 - This repository intentionally does not include any activation flow.
